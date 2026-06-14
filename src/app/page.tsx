@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#090a0b] flex flex-col font-sans text-white">
+    <div className="min-h-screen bg-[#090a0b] flex flex-col font-sans text-white relative">
       
       {/* Sticky Top Nav */}
       <header className="sticky top-0 z-50 bg-[#090a0b]/90 backdrop-blur-sm border-b border-[#1e293b] px-6 py-4 flex justify-between items-center">
@@ -25,9 +25,6 @@ export default function Home() {
             <div className="w-5 h-5 rounded-full bg-[#1e293b]"></div>
             <div className="w-5 h-5 rounded-full bg-[#1e293b]"></div>
           </div>
-          <button className="bg-transparent text-white border border-[#334155] hover:bg-white/5 font-medium px-4 py-1.5 rounded-md text-xs transition-colors">
-            Connect Wallet
-          </button>
         </div>
       </header>
 
@@ -47,7 +44,7 @@ export default function Home() {
             <Link href="/dashboard" className="bg-[#00ff66] text-black hover:opacity-90 font-bold px-8 py-4 rounded-md text-base transition-opacity">
               Enter Dashboard
             </Link>
-            <a href="#" className="bg-transparent text-white border border-[#334155] hover:bg-white/5 font-medium px-8 py-4 rounded-md text-base transition-colors flex items-center gap-2">
+            <a href="https://github.com/glitch3x/aegis-mcp" target="_blank" rel="noreferrer" className="bg-transparent text-white border border-[#334155] hover:bg-white/5 font-medium px-8 py-4 rounded-md text-base transition-colors flex items-center gap-2">
               Read Documentation <span className="text-[#334155]">↗</span>
             </a>
           </div>
