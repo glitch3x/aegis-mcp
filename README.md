@@ -18,6 +18,19 @@ When a Web Application Firewall (WAF) triggers a critical alert (e.g., an unauth
 - **Editor**: `@monaco-editor/react` for embedded SPL query viewing
 - **Icons**: Lucide React
 
+### Splunk Integration Configuration
+
+Aegis features a **Hybrid Splunk Backend**. It contains real execution logic using the Splunk REST API (`/services/search/jobs`), but safely falls back to simulated data if no Splunk credentials are provided. This guarantees the UI functions flawlessly for testing and demos.
+
+To connect Aegis to a real Splunk Enterprise or Splunk Cloud instance:
+1. Rename `.env.example` to `.env`.
+2. Provide your Splunk Host and Token:
+   ```env
+   SPLUNK_HOST=https://your-splunk-instance:8089
+   SPLUNK_TOKEN=your_real_splunk_auth_token_here
+   ```
+3. When you run a simulation, the backend will automatically detect the credentials, bypass the mock, and execute the generated SPL directly against your live Splunk index.
+
 ### Getting Started
 
 First, install the dependencies:
